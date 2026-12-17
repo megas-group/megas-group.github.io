@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://megas-group.github.io/sitemap.xml
